@@ -261,4 +261,6 @@ An **abstract class** provides a common structure and can contain properties, im
 A **trait** allows methods to be reused in different classes without requiring inheritance. In this assignment, the `Timestampable` trait provides the reusable `stamp()` method.
 
 ## AI use statement
+### AI Usage Statement
 
+I used ChatGPT as a learning and support tool while completing this assignment. It helped me understand PHP concepts such as encapsulation, inheritance, polymorphism and abstraction, as well as review code structure and identify errors. I reviewed, tested and worked through the implementation to improve my understanding of the concepts. The final submission reflects my understanding of the solutions.
