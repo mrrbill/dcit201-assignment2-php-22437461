@@ -30,6 +30,11 @@ php index.php
 ```
 
 ### Question 4
+```text
+cd q4-abstraction
+php index.php
+```
+
 
 
 ## Output
@@ -155,7 +160,36 @@ PS C:\Users\dell\dcit201-assignment2-php-22437461\q3-polymorphism>
 ### Question 4 output
 
 ```text
+PS C:\Users\dell\dcit201-assignment2-php-22437461> cd q4-abstraction
+>> php index.php
+========== CSV REPORT ==========
 
+Name,Course,Score
+Ama Mensah,DCIT 201,85
+Kofi Asante,DCIT 203,72
+Abena Owusu,MATH 201,68
+Number of records: 3
+Generated on 2026-12-28
+
+========== MARKDOWN REPORT ==========
+
+# Student Academic Report
+
+| Name | Course | Score |
+| --- | --- | --- |
+| Ama Mensah | DCIT 201 | 85 |
+| Kofi Asante | DCIT 203 | 72 |
+| Abena Owusu | MATH 201 | 68 |
+Number of records: 3
+Generated on 2026-12-28
+
+========== SAVING REPORTS ==========
+CSV saved to: output/student_report.csv
+Markdown saved to: output/student_report.md
+
+========== ABSTRACT CLASS TEST ==========
+Error: Cannot instantiate abstract class ReportExporter
+PS C:\Users\dell\dcit201-assignment2-php-22437461\q4-abstraction> 
 ```
 
 ## README answers
@@ -214,7 +248,17 @@ To support a new payment method, such as a Gift Voucher, I would create a new cl
 I would not need to change the existing checkout() function because it already accepts any object that implements the interface.
 
 ### Question 4 answers
+### 1. Why is export() final while formatHeader() and formatRow() are abstract?
 
+The `export()` method is final because every report exporter should follow the same export process. This prevents child classes from changing the main process. However, `formatHeader()` and `formatRow()` are abstract because different exporters need different formatting methods. For example, CSV uses commas, while Markdown uses table formatting.
+
+### 2. Difference between an Interface, Abstract Class and Trait
+
+An **interface** defines methods that implementing classes must provide. It specifies what a class must do.
+
+An **abstract class** provides a common structure and can contain properties, implemented methods and abstract methods. It cannot be instantiated directly.
+
+A **trait** allows methods to be reused in different classes without requiring inheritance. In this assignment, the `Timestampable` trait provides the reusable `stamp()` method.
 
 ## AI use statement
 
