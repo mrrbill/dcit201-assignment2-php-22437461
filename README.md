@@ -31,13 +31,81 @@ php index.php
 ### Question 1 output
 
 ```text
+====================================
+       STUDENT ACADEMIC RECORD
+====================================
 
+Student Name: Ama Mensah
+Student ID: 12345678
+
+===== ADDING VALID SCORES =====
+bool(true)
+bool(true)
+bool(true)
+bool(true)
+
+===== TESTING INVALID SCORE =====
+bool(false)
+
+===== TESTING DUPLICATE COURSE =====
+bool(false)
+
+===== TESTING INVALID COURSE CODE =====
+bool(false)
+
+===== COURSE INFORMATION =====
+DCIT 201 Score: 85
+DCIT 203 Score: 72
+Total Courses: 4
+Average Score: 78.75
+
+===== COURSE GRADES =====
+DCIT 201 Grade: A
+DCIT 203 Grade: B
+MATH 201 Grade: C+
+STAT 111 Grade: A
+DCIT 207 Grade: N/A
+
+===== TESTING EMPTY NAME =====
+Error: Name cannot be empty.
+
+===== TESTING PRIVATE SCORES =====
+Error: Cannot access private scores from outside the class.
+
+===== TESTING READONLY STUDENT ID =====
+Error: Cannot modify readonly student ID.
+
+====================================
+          TESTING COMPLETED
+====================================
 ```
 
 ### Question 2 output
 
 ```text
+======== CAMPUS SHOP PRODUCTS ==========
 
+===== PRODUCT SUMMARIES =====
+Jasmine Rice 5kg (FD-001) - GHS 120.00 | Expiry Date: 2026-10-15
+Peak Milk (FD-002) - GHS 25.00 | Expiry Date: 2027-12-30
+HP Laptop (EL-001) - GHS 4,500.00 | Warranty: 24 months
+Samsung Galaxy (SP-001) - GHS 3,000.00 | Warranty: 12 months | Storage: 256GB
+
+===== FOOD EXPIRY CHECK =====
+Jasmine Rice Expired: Yes
+Peak Milk Expired: No
+
+===== SMARTPHONE DISCOUNT =====
+Before Discount: Samsung Galaxy (SP-001) - GHS 3,000.00 | Warranty: 12 months | Storage: 256GB
+After 10% Discount: Samsung Galaxy (SP-001) - GHS 2,700.00 | Warranty: 12 months | Storage: 256GB
+
+===== INHERITANCE CHECK =====
+Is SmartPhone a Product? bool(true)
+SmartPhone Parent Class: ElectronicItem
+
+===== FINAL METHOD CHECK =====
+Phone SKU: SP-001
+PS C:\Users\dell\dcit201-assignment2-php-22437461> 
 ```
 
 ### Question 3 output
